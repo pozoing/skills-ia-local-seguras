@@ -1,9 +1,10 @@
 # Skills para montar y revisar una red de servidores con IA local
 
-Dos *skills* para Claude: guiones que una IA ejecuta y verifica paso a paso. Todos los datos de ejemplo son ficticios; la IA te pide los reales y no los incluye en ningún archivo publicado.
+Tres *skills* para Claude: guiones que una IA ejecuta y verifica paso a paso. Todos los datos de ejemplo son ficticios; la IA te pide los reales y no los incluye en ningún archivo publicado.
 
 | Skill | Qué hace |
 |---|---|
+| `reparto-tareas-red` | Plantilla para decidir en qué equipo y modelo corre cada tarea, con el hardware como entrada. Se completa con los datos reales de cada usuario. |
 | `montar-servidores-laptop` | 18 guías para montar un servidor propio en un equipo Linux: Docker, Nextcloud, Forgejo, n8n, Ollama y LM Studio, Tailscale, respaldos, cifrado y seguridad de accesos. Incluye scripts de medición en paralelo de las IAs, un proxy con token y TLS, un filtro SSH de verbos fijos y el guardado cifrado de un token. |
 | `revision-red-post-reinicio` | Revisión de solo lectura tras un reinicio: servicios, discos, IAs, comunicaciones y seguridad. Propone acciones y el usuario decide cuáles aplicar. |
 

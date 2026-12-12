@@ -3,7 +3,7 @@
 Autor: **Jorge Pozo Escobar, CuantIA Ingeniería SpA + Claude (Anthropic)**
 Identificador de autoría: `5cfe2f42-ae04-44be-b160-833f47569219`
 Fecha de esta versión: 2026-12-12
-Resumen criptográfico del contenido (SHA-256 del `MANIFEST.sha256`): `8373886d0b50cc8f0eb4d5153a9d9ab821eeaefd311d0cd3d16455be6678e8c6`
+Resumen criptográfico del contenido (SHA-256 del `MANIFEST.sha256`): `f34ea3905bfb2e7e059ebf88db4875e320bd062cfcde696388c135753ca28c52`
 
 Este resumen cambia si se modifica cualquier archivo. El autor conserva en privado huellas de fragmentos del texto
 y del código para poder demostrar que un material ajeno los reproduce.
